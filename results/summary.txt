@@ -1,0 +1,3 @@
+Total DE genes (p<0.05 & |log2FC|>1): 13
+Top 20 DEGs saved in top20_DEGs.csv
+Full DE results saved in DE_results_subset.csv
